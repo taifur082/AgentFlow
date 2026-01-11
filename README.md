@@ -1,7 +1,7 @@
 
-# 🤖 AgentFlow
+# 🤖 AgentHub
 
-AgentFlow is a powerful AI agent chatbot platform that demonstrates the power of AI agents using LangGraph, Groq, OpenAI, and Tavily search integration. Users can interact with multi-provider AI agents via a modern UI built in Streamlit, and backend logic powered by FastAPI.
+AgentHub is a powerful AI agent chatbot platform that demonstrates the power of AI agents using LangGraph, Groq, OpenAI, and Tavily search integration. Users can interact with multi-provider AI agents via a modern UI built in Streamlit, and backend logic powered by FastAPI.
 
 ---
 
@@ -270,5 +270,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on contributing to this pr
 
 ## 📬 Contact
 
-Created with ❤️ by [Chinmoy Mitra](https://github.com/Chinmoy17)  
+Created with ❤️ by [Taifur Rahman](https://github.com/taifur082)  
 Feel free to open issues or contribute!
